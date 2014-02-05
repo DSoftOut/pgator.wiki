@@ -28,7 +28,7 @@ Config example
 	
 	"sqlWait": 150,
 	
-	"sqlLogin" : "login",
+	"sqlAuth" : "",
 	
 	"sqlJsonTable" : "json_rpc"
 }
@@ -43,7 +43,7 @@ Config example
   * `maxConn`[*] - Number of maximum connections to SQL server
 * `sqlTimeout`[*] - SQL connection / response timeout.
 * `sqlWait` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
-* `sqlLogin`[*] - Name of varibale used in sql queries.
+* `sqlAuth`[*] - Auth information for sql queries.
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 
 **[*]** - required parameters.
