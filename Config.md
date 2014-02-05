@@ -1,0 +1,49 @@
+Application config is a text file (UTF-8), which contains json string.
+
+Config example
+```
+{
+	"bindAddress" : "0.0.0.0",
+	
+	"hostName" : "",
+	
+	"port" : 8888,
+	
+	"maxConn" : 50,
+	
+	"sqlServers" : [
+		{
+			"name" : "sql1",
+			"connString" : "",
+			"maxConn" : 1
+		},
+		{
+			"name" : "sql2",
+			"connString" : "",
+			"maxConn" : 2
+		}
+	],
+	
+	"sqlTimeout": 100,
+	
+	"sqlWait": 150,
+	
+	"sqlLogin" : "login",
+	
+	"sqlJsonTable" : "json_rpc"
+}
+```
+* `bindAddress` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
+* `hostName` - Determines the server host name. If multiple servers are listening on the same port, the host name will determine which one gets a request.
+* `port`[*] - The port on which the HTTP server is listening.
+* `maxConn` - Number of maximum HTTP connections.
+* `sqlServers`[*] - Array of sql servers.
+  * `name`[*] - SQL server name.
+  * `connString`[*] - PostgreSQL rule connection string.
+  * `maxConn`[*] - Number of maximum connections to SQL server
+* `sqlTimeout`[*] - SQL connection / response timeout.
+* `sqlWait` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
+* `sqlLogin`[*] - Name of varibale used in sql queries.
+* `sqlJsonTable`[*] - JSON-RPC to SQL table name.
+
+**[*]** - required parameters.
