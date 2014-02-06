@@ -3,9 +3,12 @@ Application config is a text file (UTF-8), which contains json string.
 Config example
 ```
 {
-	"bindAddress" : "0.0.0.0",
-	
-	"hostName" : "",
+	"bindAddresses" : [
+            "::",
+            "0.0.0.0",
+	],
+
+	"hostname" : "",
 	
 	"port" : 8888,
 	
@@ -33,8 +36,8 @@ Config example
 	"sqlJsonTable" : "json_rpc"
 }
 ```
-* `bindAddress` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
-* `hostName` - Determines the server host name. If multiple servers are listening on the same port, the host name will determine which one gets a request.
+* `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
+* `hostname` - Determines the server host name. If multiple servers are listening on the same port, the host name will determine which one gets a request.
 * `port`[*] - The port on which the HTTP server is listening.
 * `maxConn` - Number of maximum HTTP connections.
 * `sqlServers`[*] - Array of sql servers.
