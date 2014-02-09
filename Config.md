@@ -29,7 +29,7 @@ Config example
 	
 	"sqlTimeout": 100,
 	
-	"sqlWait": 150,
+	"sqlReconnectTime": 150,
 	
 	"sqlAuth" : "",
 	
@@ -45,7 +45,7 @@ Config example
   * `connString`[*] - PostgreSQL rule connection string.
   * `maxConn`[*] - Number of maximum connections to SQL server
 * `sqlTimeout`[*] - SQL connection / response timeout.
-* `sqlWait` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
+* `sqlReconnectTime` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
 * `sqlAuth`[*] - Auth information for sql queries.
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 
