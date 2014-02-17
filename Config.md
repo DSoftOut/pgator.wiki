@@ -31,7 +31,7 @@ Config example
 	
 	"sqlReconnectTime": 150,
 	
-	"sqlAuth" : "",
+	"sqlAuth" : ["login", "password"],
 	
 	"sqlJsonTable" : "json_rpc"
 }
@@ -46,7 +46,7 @@ Config example
   * `maxConn`[*] - Number of maximum connections to SQL server
 * `sqlTimeout`[*] - SQL connection / response timeout.
 * `sqlReconnectTime` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
-* `sqlAuth`[*] - Auth information for sql queries.
+* `sqlAuth`[*] - Auth information for sql queries. (Names of sql variables).
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 
 **[*]** - required parameters.
