@@ -41,7 +41,7 @@ Config example
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
 * `hostname` - Determines the server host name. If multiple servers are listening on the same port, the host name will determine which one gets a request.
 * `port`[*] - The port on which the HTTP server is listening.
-* `maxConn` - Number of maximum HTTP connections.
+* `maxConn`[*] - Number of maximum HTTP connections.
 * `sqlServers`[*] - Array of sql servers.
   * `name`[*] - SQL server name.
   * `connString`[*] - PostgreSQL rule connection string.
