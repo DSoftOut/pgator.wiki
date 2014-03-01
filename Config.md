@@ -34,6 +34,8 @@ Config example
 	"sqlAuth" : ["login", "password"],
 	
 	"sqlJsonTable" : "json_rpc"
+
+        "vibelog" : "logs/http.log"
 }
 ```
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
@@ -48,5 +50,6 @@ Config example
 * `sqlReconnectTime` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
 * `sqlAuth`[*] - Auth information for sql queries. (Names of sql variables).
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
+* `vibelog` - Vibe log file path.
 
 **[*]** - required parameters.
