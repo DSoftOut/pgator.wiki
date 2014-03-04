@@ -3,7 +3,7 @@
 3. Edit config
 4. Run program `rpc-sql-proxy --daemon` or just `./rpc-sql-proxy` (run in terminal mode)
 5. For restart use `kill -SIGHUP <pid>`
-6. Stop the programm with `kill <pid>'
+6. Stop the programm with `kill <pid>`
 
 
 ***
