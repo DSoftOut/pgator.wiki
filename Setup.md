@@ -1,5 +1,5 @@
 1. Compile at release mode.
-2. First run. Program will create minimal config. (See output)
+2. Generate config (if necessary) `rpc-sql-proxy --gen-config=rpc-sql-proxy.conf`
 3. Edit config
 4. Run program `rpc-sql-proxy --daemon` or just `./rpc-sql-proxy` (run in terminal mode)
 5. For restart use `kill -SIGHUP <pid>`
