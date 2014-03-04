@@ -35,9 +35,9 @@ Config example
 	
 	"sqlJsonTable" : "json_rpc",
 
-        "vibelog" : "http.log",
+      "vibelog" : "http.log",
 
-        "logname" : "log0.log"
+      "logname" : "log0.log"
 }
 ```
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
