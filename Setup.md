@@ -11,7 +11,7 @@ If not recognized option `--configDir` and `--configName` on linux program tries
 You can manually set config file with `rpc-sql-proxy --configName=<config name> --configDir=<config dir>`
 
 ## Logs
-On linux default logs directroy is `/var/log/rpc-sql-proxy`, on windows `/logs`.
+On linux default logs directroy is `/var/log/rpc-sql-proxy`, on windows `./logs`.
 
 By default vibe log is `http.txt` (see config). It contains vibe output.
 
