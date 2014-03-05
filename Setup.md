@@ -6,7 +6,7 @@
 6. Stop the program with `kill <pid>`
 
 ## Configs
-If not recognized option `--configDir` and `--configName` on linux program tries to load `rpc-sql-proxy.conf` from `~/.config/rpc-sql-proxy/rpc-sql-proxy.conf` (if failed tries from `/etc/rpc-sql-proxy.conf`), on windows `./rpc-sql-proxy.conf'.
+If not recognized option `--configDir` and `--configName` on linux program tries to load `rpc-sql-proxy.conf` from `~/.config/rpc-sql-proxy/rpc-sql-proxy/` (if failed tries from `/etc/rpc-sql-proxy/`), on windows from `./rpc-sql-proxy/'.
 
 You can manually set config file with `rpc-sql-proxy --configName=<config name> --configDir=<config dir>`
 
