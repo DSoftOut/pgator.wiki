@@ -6,13 +6,11 @@
 6. Stop the program with `kill <pid>`
 
 ## Configs
-If not recognized option `--configDir` and `--configName` on linux program tries to load `rpc-sql-proxy.conf` from `~/.config/rpc-sql-proxy/` (if failed tries from `/etc/rpc-sql-proxy/`), on windows from `./rpc-sql-proxy/`.
+If not recognized option `--config` on linux program tries to load `rpc-sql-proxy.conf` from `~/.config/rpc-sql-proxy/` (if failed tries from `/etc/rpc-sql-proxy/`), on windows from `./`.
 
-You can manually set config file with `rpc-sql-proxy --configName=<config name> --configDir=<config dir>`
+You can manually set config file with `rpc-sql-proxy --config=<config path>`
 
 ## Logs
 On linux default logs directroy is `/var/log/rpc-sql-proxy`, on windows `./logs`.
 
 By default vibe log is `http.txt` (see config). It contains vibe output.
-
-Program also create `rpc-sql-proxy.log` in log directory. It contains start/stop information. You can manually set it location with `--logName=<name> --logDir=<dir>`
