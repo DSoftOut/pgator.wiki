@@ -35,9 +35,9 @@ Config example
 	
 	"sqlJsonTable" : "json_rpc",
 
-    "vibelog" : "http.log",
+    "vibelog" : "logs/http.log",
 
-    "logname" : "log0.log"
+    "logname" : "logs/log0.log"
 }
 ```
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
@@ -53,6 +53,6 @@ Config example
 * `sqlAuth`[*] - Auth information for sql queries. (Names of sql variables).
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 * `vibelog` - Vibe log file path.
-* `logname`[*] - Log file name. Directory to logs on linux is `/var/log/rpc-sql-proxy/`
+* `logname`[*] - Log file path. Hint: default directory to logs on linux is `/var/log/rpc-sql-proxy/`
 
 **[*]** - required parameters.
