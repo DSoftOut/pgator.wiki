@@ -6,7 +6,7 @@
 6. Stop the program with `kill <pid>`.
 
 ##Requirements
-### PostgreSQL 9.2+
+### PostgreSQL 9.1+
 On linux `libpq.so` (or `libpq.so.5`).
 
 On windows `libpq.dll`, `libintl.dll` (only 32 bit arch supported yet).
