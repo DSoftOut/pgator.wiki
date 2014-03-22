@@ -50,9 +50,9 @@ Config example
   * `maxConn`[*] - Number of maximum connections to SQL server
 * `sqlTimeout`[*] - SQL connection / response timeout.
 * `sqlReconnectTime` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
-* `sqlAuth`[*] - Auth information for sql queries. (Names of sql variables).
+* `sqlAuth` - Auth information for sql queries. (Names of sql variables).
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
-* `vibelog` - Vibe log file path.
+* `vibelog`[*] - Vibe log file path.
 * `logname`[*] - Log file path. Hint: default directory to logs on linux is `/var/log/rpc-sql-proxy/`
 
 **[*]** - required parameters.
