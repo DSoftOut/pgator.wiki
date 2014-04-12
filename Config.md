@@ -28,7 +28,7 @@ Config example
 	],
 	
 	"sqlTimeout": 100,
-	
+	"aliveCheckTime": 3000,
 	"sqlReconnectTime": 150,
 	
 	"sqlAuth" : ["login", "password"],
@@ -49,6 +49,7 @@ Config example
   * `connString`[*] - PostgreSQL rule connection string.
   * `maxConn`[*] - Number of maximum connections to SQL server
 * `sqlTimeout`[*] - SQL connection / response timeout.
+* `aliveCheckTime` - connection pool does test queries to check connections over this time in milliseconds. Default is 3 seconds.
 * `sqlReconnectTime` - Timeout appearance of free sql connection. By default, `sqlTimeout` used.
 * `sqlAuth` - Auth information for sql queries. (Names of sql variables).
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
