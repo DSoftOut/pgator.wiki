@@ -37,7 +37,9 @@ Config example
 
     "vibelog" : "logs/http.log",
 
-    "logname" : "logs/log0.log"
+    "logname" : "logs/log0.log",
+    "userid": 1000,
+    "groupid": 1000
 }
 ```
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
@@ -55,5 +57,7 @@ Config example
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 * `vibelog`[*] - Vibe log file path.
 * `logname`[*] - Log file path. Hint: default directory to logs on linux is `/var/log/rpc-sql-proxy/`
+* `userid` - user id used to low server privileges, if isn't specified then server cannot drop root
+* `groupid` - group id used to low server privileges, if isn't specified then server cannot drop root 
 
 **[*]** - required parameters.
