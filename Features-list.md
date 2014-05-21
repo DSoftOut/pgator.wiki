@@ -1,4 +1,4 @@
-* Creates a RESTful [JSON-RPC 2.0](http://www.jsonrpc.org/specification) API to RDBMS.
+* Creates an [JSON-RPC 2.0](http://www.jsonrpc.org/specification) API to RDBMS.
 * Daemon running mode. If -daemon|-d flag is passed to the application, then server have to detach itself from a tty. Logging file names are kept in configuration file. Control of the daemon is done via sending posix sygnals.
 * GNU/Linux platform (POSIX signals are used to operate).
 * Additional authorization information kept in HTTP request.
