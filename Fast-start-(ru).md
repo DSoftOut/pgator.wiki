@@ -1,6 +1,6 @@
 Для сборки потребуются:
 
-* компилятор dmd - http://dlang.org
+* компилятор dmd - http://dlang.org/download.html
 * система управления пакетами dub - http://code.dlang.org/download
 * клиентские библиотеки PostgreSQL:
  * On linux libpq.so (or libpq.so.5)
