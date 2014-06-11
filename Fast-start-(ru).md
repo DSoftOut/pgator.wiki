@@ -2,6 +2,9 @@
 
 * компилятор dmd - http://dlang.org
 * система управления пакетами dub - http://code.dlang.org/download
+* клиентские библиотеки PostgreSQL:
+ * On linux libpq.so (or libpq.so.5)
+ * On windows libpq.dll, libintl.dll (only 32 bit arch supported yet)
 
 Клонируем репозиторий pgator, заходим в полученную директорию и выполняем команду сборки:
 
