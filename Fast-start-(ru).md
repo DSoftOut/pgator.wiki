@@ -1,7 +1,7 @@
 Для сборки потребуются:
 
 * компилятор dmd (http://dlang.org/download.html)
-* система управления пакетами dub (http://code.dlang.org/download)
+* утилита сборки проектов dub (http://code.dlang.org/download)
 * клиентские библиотеки PostgreSQL:
  * On linux libpq.so (or libpq.so.5)
  * On windows libpq.dll, libintl.dll (only 32 bit arch supported yet)
