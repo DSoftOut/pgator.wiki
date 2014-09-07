@@ -59,5 +59,6 @@ Config example
 * `logname`[*] - Log file path. Hint: default directory to logs on linux is `/var/log/rpc-sql-proxy/`
 * `userid` - user id used to low server privileges, if isn't specified then server cannot drop root
 * `groupid` - group id used to low server privileges, if isn't specified then server cannot drop root 
+* `logAllTransactions` - `true`/`false` flag. Default is `false`. If set to `true` all transactions are logged.
 
 **[*]** - required parameters.
