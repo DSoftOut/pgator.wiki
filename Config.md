@@ -38,8 +38,8 @@ Config example
     "vibelog" : "logs/http.log",
 
     "logname" : "logs/log0.log",
-    "userid": 1000,
-    "groupid": 1000
+    "userid": "postgres",
+    "groupid": "postgres"
 }
 ```
 * `bindAddresses` - The interfaces on which the HTTP server is listening. By default, the server will listen on all IPv4 and IPv6 interfaces.
