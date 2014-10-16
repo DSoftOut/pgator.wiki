@@ -57,8 +57,8 @@ Config example
 * `sqlJsonTable`[*] - JSON-RPC to SQL table name.
 * `vibelog`[*] - Vibe log file path.
 * `logname`[*] - Log file path. Hint: default directory to logs on linux is `/var/log/rpc-sql-proxy/`
-* `userid` - user id used to low server privileges, if isn't specified then server cannot drop root
-* `groupid` - group id used to low server privileges, if isn't specified then server cannot drop root 
+* `userid` - user id (int or user name) used to low server privileges, if isn't specified then server cannot drop root
+* `groupid` - group id (int or group name) used to low server privileges, if isn't specified then server cannot drop root 
 * `logSqlTransactions` - `true`/`false` flag. Default is `false`. If set to `true` all transactions are logged.
 * `logJsonQueries` - `true`/`false` flag. Default is `false`. If set to `true` all JSON RPC requests are logged.
 
