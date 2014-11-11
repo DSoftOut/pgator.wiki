@@ -11,6 +11,7 @@ CREATE TABLE json_rpc
   reset_by text[], -- a list of signals that reset cached of the method
   commentary text,
   result_filter boolean[], -- if set marks which query result should be included in json respond
+  one_row_flags boolean[], -- if set marks which query should return only one row (0 or more than 1 will be rollbacked)
   CONSTRAINT json_rpc_pkey PRIMARY KEY (method)
 )
 WITH (
