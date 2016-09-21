@@ -1,5 +1,3 @@
-pgator - server that transforms JSON-RPC calls into SQL queries for PostgreSQL.
-
 ####Зачем это надо?
 Чтобы работать с SQL БД необходим API.
 
